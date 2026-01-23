@@ -14,18 +14,18 @@ import codecs
 
 output_file = 'output.txt'
 
-excel_file_name = 'Quizzfragor.xlsx'
-excel_sheet_swedish = 'Frågorna på Svenska'
-excel_sheet_finnish = 'Frågorna på Finska'
+excel_file_name = '2026.xlsx'
+excel_sheet_swedish = 'Frågorna på svenska'
+excel_sheet_finnish = 'Frågorna på finska'
 
-excel_row_skip = 1 # how many rows to skip (ex. header row)
+excel_row_skip = 3 # how many rows to skip (ex. header row)
 
 excel_col_company_name = 0
-excel_col_logo_url = 1
-excel_col_question = 2
-excel_col_correct_answer = 3
-excel_col_incorrect_answer1 = 4
-excel_col_incorrect_answer2 = 5
+excel_col_logo_url = 5
+excel_col_question = 1
+excel_col_correct_answer = 2
+excel_col_incorrect_answer1 = 3
+excel_col_incorrect_answer2 = 4
 
 logos_download_folder = 'logos'
 
@@ -93,10 +93,14 @@ def clear_folder(folder):
 
 def parse_excel_file(file, sheet_swedish, sheet_finnish):
     try:
-        data_swedish = pd.read_excel(file, sheet_name=sheet_swedish, index_col=None)
-        data_finnish = pd.read_excel(file, sheet_name=sheet_finnish, index_col=None)
-    except:
-        raise Exception('Could not read excel file: ' + file + ', sheets: ' + sheet_swedish + ", " + sheet_finnish)
+        data_swedish = pd.read_excel(file, sheet_name=sheet_swedish, index_col=None, skiprows=excel_row_skip, header=None)
+        data_finnish = pd.read_excel(file, sheet_name=sheet_finnish, index_col=None, skiprows=excel_row_skip, header=None)
+    except Exception as e:
+        raise Exception(
+            f"Could not read excel file '{file}', \n"
+            f"sheets: '{sheet_swedish}', '{sheet_finnish}'. \n"
+            f"Original error: {e}"
+        )
 
     swedish_row_count = len(data_swedish)
     finnish_row_count = len(data_finnish)
@@ -169,7 +173,15 @@ def dataframe_to_question(row, data_swedish, data_finnish):
     )
 
 def to_url_safe_name(name):
-    return re.sub('[^a-zA-Z\-_]', '', name.lower().replace(' ', '-').replace('å','a').replace('ä','a').replace('ö','o'))
+    return re.sub(
+        '[^a-zA-Z_-]',
+        '',
+        name.lower()
+            .replace(' ', '-')
+            .replace('å', 'a')
+            .replace('ä', 'a')
+            .replace('ö', 'o')
+    )
 
 # Classes
 # --------------------------------------------------
@@ -191,6 +203,8 @@ class Question:
         self.finnish = finnish
         self.answers = answers
         self.logo_url = 'undefined' # needs to be computed later..
+
+        # print(self.company + " ::: " + self.logo_download_logo_urlurl + "\n\n")
 
 # Run application
 # --------------------------------------------------
