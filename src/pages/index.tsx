@@ -6,42 +6,43 @@ import { GetStaticProps } from 'next';
 import { useTranslation } from 'next-i18next';
 
 const companyLogos = [
-  { src: "logos/alfen-elkamo-oy-ab.png", name: "Alfen Elkamo Oy Ab" },
-  { src: "logos/alholmen-industrial-park.jpg", name: "Alholmen Industrial Park" },
-  { src: "logos/amada-automation-europe.svg", name: "AMADA Automation Europe" },
-  { src: "logos/b-portin-ab-oy.png", name: "B. Portin Ab Oy" },
-  { src: "logos/baltic-yachts.svg", name: "Baltic Yachts" },
-  { src: "logos/bs-metall-ab-oy.svg", name: "BS-Metall Ab Oy" },
-  { src: "logos/caverion-suomi-oy.jpg", name: "Caverion Suomi Oy" },
-  { src: "logos/dobrafinland-oy-ab.jpg", name: "Dobrafinland Oy Ab" },
-  { src: "logos/ekeri-oy.jpg", name: "Ekeri Oy" },
+  { src: "logos/alholmen-industrial-park.png", name: "Alholmen Industrial Park" },
+  { src: "logos/amada-automation-europe.pdf", name: "AMADA Automation Europe" },
+  { src: "logos/autocirc-erikssons-ab.jpg", name: "Autocirc Erikssons Ab" },
+  { src: "logos/baltic-yachts.pdf", name: "Baltic Yachts" },
+  { src: "logos/beamex.png", name: "Beamex" },
+  { src: "logos/bs-metall-ab-oy.pdf", name: "BS-Metall Ab Oy" },
+  { src: "logos/ekorosk-ab-oy.pdf", name: "Ekorosk Ab Oy" },
   { src: "logos/eur-mark-oy-ab.jpg", name: "Eur-Mark Oy Ab" },
-  { src: "logos/fluid-bag-oy-ab.jpg", name: "Fluid-Bag Oy Ab" },
-  { src: "logos/fresh-servant.jpg", name: "Fresh Servant" },
-  { src: "logos/handelslaget-kpo.png", name: "Handelslaget KPO" },
+  { src: "logos/fresh-servant-oy-ab.jpg", name: "Fresh Servant Oy Ab" },
   { src: "logos/herrfors-oy-ab.jpg", name: "Herrfors Oy Ab" },
-  { src: "logos/herrmans-bike-components.svg", name: "Herrmans Bike Components" },
-  { src: "logos/ingves--svanback-ab-oy.svg", name: "Ingves & Svanbäck Ab Oy" },
-  { src: "logos/kongsberg-maritime-finland-oy.png", name: "Kongsberg Maritime Finland OY" },
-  { src: "logos/kpedu-keski-pohjanmaan-koulutusyhtyma.png", name: "Kpedu, Keski-Pohjanmaan koulutusyhtymä" },
-  { src: "logos/kronos-machinery-oy-ab.png", name: "Kronos Machinery Oy Ab" },
-  { src: "logos/mirka.svg", name: "Mirka" },
-  { src: "logos/nautor-oy-ab.svg", name: "Nautor Oy Ab" },
-  { src: "logos/nordic-lights-ltd.svg", name: "Nordic Lights Ltd." },
-  { src: "logos/ostp-finland-oy-ab.jpg", name: "OSTP Finland Oy Ab" },
-  { src: "logos/pavis-oy-ab.png", name: "Pavis Oy Ab" },
-  { src: "logos/prevex-oy-ab.jpg", name: "Prevex Oy Ab" },
-  { src: "logos/projekt-integration-works-staden-jakobstadintegrationsenheten.jpeg", name: "Projekt Integration Works, (Staden Jakobstad/Integrationsenheten)" },
-  { src: "logos/rani-plast-ab-oy.jpg", name: "Rani Plast Ab Oy" },
-  { src: "logos/snellmans-kottforadling.svg", name: "Snellmans Köttförädling" },
+  { src: "logos/herrmans-bike-components.pdf", name: "Herrmans Bike Components" },
+  { src: "logos/hotel-kaarle-karleby-restaurang-och-hotel.jpg", name: "Hotel Kaarle (Karleby) Restaurang och hotel" },
+  { src: "logos/ingves--svanback-ab-oy.png", name: "Ingves & Svanbäck Ab Oy" },
+  { src: "logos/keski-pohjanmaan-koulutusyhtyma.png", name: "Keski-Pohjanmaan koulutusyhtymä" },
+  { src: "logos/korv-gorans.", name: "Korv-Görans" },
+  { src: "logos/kronoby-kommun.jpg", name: "Kronoby kommun" },
+  { src: "logos/mirka.jpg", name: "Mirka" },
+  { src: "logos/mkm-solutions-ab.png", name: "MKM Solutions Ab" },
+  { src: "logos/nautor-oy-ab.pdf", name: "Nautor Oy Ab" },
+  { src: "logos/navigatorn-staden-jakobstad.pdf", name: "Navigatorn/ Staden Jakobstad" },
+  { src: "logos/nordic-lights-ltd.pdf", name: "Nordic Lights Ltd." },
+  { src: "logos/nordic-rakennus-oy.jpg", name: "Nordic Rakennus Oy" },
+  { src: "logos/nordpipe-composite-engineering-oy.png", name: "Nordpipe Composite Engineering Oy" },
+  { src: "logos/ostp-finland-oy-ab.png", name: "OSTP Finland Oy Ab" },
+  { src: "logos/pedersorenejdens-kommunalanstallda-jhl-rf.pdf", name: "Pedersörenejdens kommunalanställda JHL rf" },
+  { src: "logos/pple-the-people-company-ab--oy.jpg", name: "PPLE The People Company Ab  Oy" },
+  { src: "logos/rani-plast--ab-oy.pdf", name: "Rani Plast  Ab Oy" },
+  { src: "logos/saxdor-yachts-oy.jpg", name: "Saxdor Yachts Oy" },
+  { src: "logos/snellmans-kottforadling-ab.svg", name: "Snellmans Köttförädling Ab" },
   { src: "logos/solving-ab-oy.jpg", name: "Solving Ab Oy" },
-  { src: "logos/sundstrom-ab-oy.jpg", name: "Sundström Ab Oy" },
-  { src: "logos/sweco-finland-oy.zip", name: "Sweco Finland Oy" },
-  { src: "logos/tetrix.svg", name: "TETRIX" },
-  { src: "logos/tyllis-oy-ab.png", name: "Tyllis Oy Ab" },
+  { src: "logos/staden-jakobstadintegrations-worksintegrationsenheten.png", name: "Staden Jakobstad/Integrations Works/Integrationsenheten" },
+  { src: "logos/sundstrom-infra-ab.jpg", name: "Sundström Infra Ab" },
+  { src: "logos/tetrix-ab-oy.jpg", name: "TETRIX Ab Oy" },
+  { src: "logos/upm-kymmene-oyj-pietarsaari-pulp-mill.png", name: "UPM-Kymmene Oyj, Pietarsaari Pulp Mill" },
   { src: "logos/varax-products-oy-ab.png", name: "Varax-Products Oy Ab" },
-  { src: "logos/yrkeshogskolan-novia.svg", name: "Yrkeshögskolan Novia" },
-  { src: "logos/osterbottens-valfardsomrade--pohjanmaan-hyvinvointialue.jpg", name: "Österbottens välfärdsområde / Pohjanmaan hyvinvointialue" }
+  { src: "logos/yrkeshogskolan-novia.jpg", name: "Yrkeshögskolan Novia" },
+  { src: "logos/osterbottens-valfardsomrade.png", name: "Österbottens välfärdsområde" }
 ];
 
 const IndexPage = () => {
@@ -53,29 +54,29 @@ const IndexPage = () => {
   }
 
   return (
-    <div className="flex flex-col items-center h-full p-4">
-     <div className="flex flex-col justify-center items-center min-h-[70vh]">
+    <div className="flex h-full flex-col items-center p-4">
+     <div className="flex min-h-[70vh] flex-col items-center justify-center">
         <Logo />
         <Link 
-          className="hover:opacity-90 hover:text-primary mt-4 font-medium text-primary-dark" href="/"
+          className="hover:text-primary text-primary-dark mt-4 font-medium hover:opacity-90" href="/"
           locale={changeLangLocale[i18n.language as 'sv'|'fi']}
         >{t("change-lang")}</Link>
 
-        <h1 className="text-2xl md:text-3xl font-light mb-10 mt-10 sm:mt-20">{t("welcome-heading")}</h1>
+        <h1 className="mb-10 mt-10 text-2xl font-light sm:mt-20 md:text-3xl">{t("welcome-heading")}</h1>
 
-        <p className="w-full max-w-[700px] text-lg text-center">{t("welcome-message")}</p>
+        <p className="w-full max-w-[700px] text-center text-lg">{t("welcome-message")}</p>
 
-        <Link href="/quiz" className="relative flex justify-center items-center mt-12 px-14 py-5 rounded-full bg-primary text-on-primary font-medium select-none outline-0 hover:bg-primary-light disabled:bg-gray-300">{t("open-quiz")}</Link>
+        <Link href="/quiz" className="bg-primary text-on-primary hover:bg-primary-light relative mt-12 flex select-none items-center justify-center rounded-full px-14 py-5 font-medium outline-0 disabled:bg-gray-300">{t("open-quiz")}</Link>
      </div>
 
-     <div className="flex flex-col items-center md:mt-6 w-full max-w-[1280px]">
-        <h3 className="font-medium w-full text-center py-4">{t("participating-companies")}</h3>
+     <div className="flex w-full max-w-[1280px] flex-col items-center md:mt-6">
+        <h3 className="w-full py-4 text-center font-medium">{t("participating-companies")}</h3>
         <div className="fill-typography-black mb-8">
           <DoubleArrowDownIcon size={40} />
         </div>
-        <div className="flex flex-wrap justify-center gap-20 w-full max-w-[1000px]">
+        <div className="flex w-full max-w-[1000px] flex-wrap justify-center gap-20">
           {companyLogos.map(logo => (
-            <div key={logo.src} className="flex items-center justify-center w-[250px]">
+            <div key={logo.src} className="flex w-[250px] items-center justify-center">
               <img src={logo.src} alt={logo.name} className="object-contain" />
             </div>
           ))}
