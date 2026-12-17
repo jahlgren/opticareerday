@@ -6,6 +6,52 @@ import { GetStaticProps } from 'next';
 import { useTranslation } from 'next-i18next';
 
 const companyLogos = [
+  { src: "logos2027/alerte-logo1b_extra.jpg", name: "Alerte-logo1B extra" },
+  { src: "logos2027/alfen-elkamo-gradientrood-horizontaal.png", name: "Alfen-Elkamo-GradientRood-Horizontaal" },
+  { src: "logos2027/amada_80th_logo_r_positive_gradation_mono2x.png", name: "AMADA 80Th Logo R Positive Gradation Mono2X" },
+  { src: "logos2027/autocirc-erikssons-logo-1.jpg", name: "Autocirc Erikssons logo (1)" },
+  { src: "logos2027/botniamarin_targa-4x4_blue_transparent-background_2025.png", name: "BotniaMarin Targa 4x4 blue transparent background 2025" },
+  { src: "logos2027/bsmetall.jpg", name: "BSMetall" },
+  { src: "logos2027/ekeri_logo_secondary_rgb_blue.png", name: "Ekeri logo secondary RGB blue" },
+  { src: "logos2027/ekororsk-logo-vari-pms-vaaka-medium.png", name: "Ekororsk-logo-vari-PMS-vaaka-MEDIUM" },
+  { src: "logos2027/eurmark-kaiser_nordic_rgb.jpg", name: "Eurmark KAISER NORDIC rgb" },
+  { src: "logos2027/fluidbag-2026_squeeze__wordmark_short-addon_offblack_tradmark.png", name: "FluidBag-2026 Squeeze wordmark short addon offblack tradmark" },
+  { src: "logos2027/fresh_logo_sposti-002.jpg", name: "Fresh logo sposti (002)" },
+  { src: "logos2027/hilltipbaslogocmyk.png", name: "HilltipBaslogoCmyk" },
+  { src: "logos2027/keymet-logo.png", name: "Keymet logo" },
+  { src: "logos2027/kongsbergmaritime-horizontal-logo-ocean-depth-dark.svg", name: "KongsbergMaritime horizontal logo - Ocean Depth Dark" },
+  { src: "logos2027/koto-jakobstad-logo.png", name: "KOTO Jakobstad logo" },
+  { src: "logos2027/kpedu_logo.png", name: "Kpedu logo" },
+  { src: "logos2027/kpedu-osuvakoulutus-logo-sininen.png", name: "Kpedu-osuvakoulutus logo sininen" },
+  { src: "logos2027/kronoby-kommun-logo.jpg", name: "Kronoby kommun logo" },
+  { src: "logos2027/mirka_logo_standard-2.jpg", name: "Mirka logo standard (2)" },
+  { src: "logos2027/mkm-logo-pdf.png", name: "MKM LOGO PDF" },
+  { src: "logos2027/norcar_port_neg.png", name: "Norcar port neg" },
+  { src: "logos2027/op_botnia_vasen_cmyk_harmaa.png", name: "OP Botnia vasen CMYK harmaa" },
+  { src: "logos2027/optimaplus-logo_-farg_transparent.png", name: "OptimaPlus logo färg Transparent" },
+  { src: "logos2027/pple-logo.jpg", name: "PPLE-logo" },
+  { src: "logos2027/prevex-logo-blue_lightblue_allaboutwatertraps_2000px-1.png", name: "Prevex-logo-blue lightblue AllAboutWaterTraps 2000px 1" },
+  { src: "logos2027/prewel-logo-2-rgb-medium.jpg", name: "Prewel logo 2 RGB MEDIUM" },
+  { src: "logos2027/ps-lyfttjanst-v2.png", name: "PS Lyfttjänst v2" },
+  { src: "logos2027/rani-logo.png", name: "Rani-logo" },
+  { src: "logos2027/snellman-logo.svg", name: "Snellman Logo" },
+  { src: "logos2027/solving_38mm.jpg", name: "Solving 38mm" },
+  { src: "logos2027/sth-steel-cmyk.png", name: "STH-steel-cmyk" },
+  { src: "logos2027/stod_botnia_tuki_logo-utan_bakgrund.png", name: "Stöd Botnia Tuki Logo-Utan Bakgrund" },
+  { src: "logos2027/sundstrom-logo.jpg", name: "Sundström-logo" },
+  { src: "logos2027/varax-logo.jpg", name: "Varax logo" },
+  { src: "logos2027/x-centria-logo-eng-1.jpg", name: "X.centria logo ENG (1)" },
+  { src: "logos2027/x-concordia_logo.png", name: "X.Concordia logo" },
+  { src: "logos2027/x-novia-logo-sv-horizontal-rgb.png", name: "X.Novia-logo-sv-horizontal-rgb" },
+  { src: "logos2027/x-optimalogo.png", name: "X.OptimaLogo" },
+  { src: "logos2027/x-step-utbildning_logo_rgb.png", name: "X.step-utbildning logo rgb" },
+  { src: "logos2027/x-sysselsattningstjanster.png", name: "X.Sysselsättningstjänster" },
+  { src: "logos2027/x-ya_logotyp_turkos_cmyk.png", name: "X.YA logotyp turkos cmyk" },
+  { src: "logos2027/xx-bakgrundsbildplantany.png", name: "XX.BakgrundsbildPlantaNy" },
+];
+
+/*
+const companyLogos = [
   { src: "logos/alholmen-industrial-park.png", name: "Alholmen Industrial Park" },
   { src: "logos/amada-automation-europe.png", name: "AMADA Automation Europe" },
   { src: "logos/autocirc-erikssons-ab.jpg", name: "Autocirc Erikssons Ab" },
@@ -44,6 +90,7 @@ const companyLogos = [
   { src: "logos/yrkeshogskolan-novia.jpg", name: "Yrkeshögskolan Novia" },
   { src: "logos/osterbottens-valfardsomrade.png", name: "Österbottens välfärdsområde" }
 ];
+*/
 
 const IndexPage = () => {
   const {t, i18n} = useTranslation();
